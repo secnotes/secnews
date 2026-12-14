@@ -5,7 +5,86 @@
     <link>https://secnotes.github.io/secnews/</link>
     <description>每日自动聚合的网络安全资讯文章</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:08:12 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:52:23 +0800</lastBuildDate>
+    <item>
+      <title>关于面向车载以太网探索攻击场景生成的行业经验：聚焦 DoIP</title>
+      <link>https://paper.seebug.org/3548</link>
+      <guid isPermaLink="true">https://paper.seebug.org/3548</guid>
+      <description>车联网的快速发展，使得车内网络安全解决方案——尤其是入侵检测（IDS）与响应系统——面临迫切需求，以应对不断演变的威胁态势。随着攻击技术日益复杂，基于自适应...</description>
+      <category>Seebug Paper</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>UPX原理概述与爱加密so加固 (20年样本)</title>
+      <link>http://bbs.kanxue.com/thread-293817.htm?style=1</link>
+      <guid isPermaLink="true">http://bbs.kanxue.com/thread-293817.htm?style=1</guid>
+      <description>UPX原理概述与爱加密so加固(20年样本)前言几个月前开始录制upx相关课程，较深入的对upx原理进行了系统的了解，研究的版本是比较老旧的版本v3.96（可能技术已经有些过时），选择这个版本的原因是在课程最后有一个锦上添花的demo演示，演示的demo是使用了爱加密加固的某个app，这个样本是20 ...</description>
+      <category>看雪论坛</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>最近比较出名的软路由雷达逆向</title>
+      <link>http://bbs.kanxue.com/thread-293826.htm?style=1</link>
+      <guid isPermaLink="true">http://bbs.kanxue.com/thread-293826.htm?style=1</guid>
+      <description>WD 采集器（wd-log-capture）逆向工程：完整工作原理
+
+文档说明：wd-log-capture，路由器侧对局流量采集器，ELF32/MIPS32LE、Go 1.26.0，8,126,657B；已 strip，保留 gopclntab。证据来源：静态反汇编（VA→文件偏移 file= ...</description>
+      <category>看雪论坛</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Android 应用读取自身签名：全路径详解</title>
+      <link>http://bbs.kanxue.com/thread-293859.htm?style=1</link>
+      <guid isPermaLink="true">http://bbs.kanxue.com/thread-293859.htm?style=1</guid>
+      <description>Android 应用读取自身签名：全路径详解
+
+范围：应用进程读取自己 App 签名的所有路径，从 Java API 一直到 svc / ioctl / 内存。基准：AOSP Android 12 ~ 14。类名、事务码、字段顺序随版本变化，文中凡是"版本相关"之处都会标注。 ...</description>
+      <category>看雪论坛</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>从 DXE 阶段到内核执行前一刻的钩子链设计、踩坑与调试记录</title>
+      <link>http://bbs.kanxue.com/thread-293862.htm?style=1</link>
+      <guid isPermaLink="true">http://bbs.kanxue.com/thread-293862.htm?style=1</guid>
+      <description>目录
+
+一、背景：为什么做这个项目
+二、实验环境与调试链路
+三、整体攻击链
+四、关键模块实现
+4.1 双模式设计：注入段模式与独立驱动模式
+4.2 钩子一：gBS-&gt;OpenProtocol
+4.3 钩子二：内联 Hook BlImgLoadPEImageEx
+4.4 ...</description>
+      <category>看雪论坛</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>[how2heap] 2. tcache_poisoning.c 详解 - 通过篡改tcache fd指针可以操控malloc返回地址的原理</title>
+      <link>http://bbs.kanxue.com/thread-293864.htm?style=1</link>
+      <guid isPermaLink="true">http://bbs.kanxue.com/thread-293864.htm?style=1</guid>
+      <description>tags:
+
+2026/11/6
+pwn
+heap
+
+
+2. tcache_poisoning.c 详解 - 通过篡改tcache fd指针可以操控malloc返回地址的原理
+本文已经发到我的 GitHub 笔记和微信公众号上了，就不填原创了哈。小白不懂规矩上一篇非首发填了原创呜 ...</description>
+      <category>看雪论坛</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>利用侧信道绕过Windows最新KALSR</title>
+      <link>http://bbs.kanxue.com/thread-293876.htm?style=1</link>
+      <guid isPermaLink="true">http://bbs.kanxue.com/thread-293876.htm?style=1</guid>
+      <description>1. 什么是KALSR
+Windows 自 64 位版本（Win7 ）起引入KASLR。开机时，ntoskrnl.exe 不再被加载到固定地址，而是加载到一个随机化的虚拟基址上。
+这样做的目的很简单：假设攻击者手握一个内核信息泄露漏洞或任意读写原语，如果事先不知道内核代码或数据的地址，漏洞利用的 ...</description>
+      <category>看雪论坛</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
     <item>
       <title>《游戏逆向入门实战（一）：PvZ 阳光内存与指针逆向全解析》</title>
       <link>http://bbs.kanxue.com/thread-293880.htm?style=1</link>
@@ -15,76 +94,260 @@
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
-      <title>无需重新训练，如何将安全能力融入大模型？</title>
-      <link>https://www.secrss.com/articles/96534</link>
-      <guid isPermaLink="true">https://www.secrss.com/articles/96534</guid>
-      <description>安全能力，也许正在从一种训练结果，逐渐变成一种可以被工程化操作的能力资产。</description>
-      <category>安全内参</category>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+      <title>底层模型备过案就安全了？公安部通报：200余款AI服务连等保都没做</title>
+      <link>https://www.anquanke.com/post/id/316660</link>
+      <guid isPermaLink="true">https://www.anquanke.com/post/id/316660</guid>
+      <description></description>
+      <category>安全客</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
-      <title>特朗普指示利用人工智能重塑联邦系统与关基网络安全防护</title>
-      <link>https://www.secrss.com/articles/96531</link>
-      <guid isPermaLink="true">https://www.secrss.com/articles/96531</guid>
-      <description>美国第19号国家安全总统备忘录：AI时代四线网络安全部署。</description>
-      <category>安全内参</category>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+      <title>36万份文件、8000万美元：雀巢这一夜，勒索团伙开了个天价</title>
+      <link>https://www.anquanke.com/post/id/316657</link>
+      <guid isPermaLink="true">https://www.anquanke.com/post/id/316657</guid>
+      <description></description>
+      <category>安全客</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
-      <title>四部门印发《工业和信息化领域非常规水利用指南（2026年版）》</title>
-      <link>https://www.secrss.com/articles/96530</link>
-      <guid isPermaLink="true">https://www.secrss.com/articles/96530</guid>
-      <description>为促进工业和信息化领域非常规水利用，制定本指南。</description>
-      <category>安全内参</category>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+      <title>你下架一个AI黑客框架，它反手长出7596个</title>
+      <link>https://www.anquanke.com/post/id/316654</link>
+      <guid isPermaLink="true">https://www.anquanke.com/post/id/316654</guid>
+      <description></description>
+      <category>安全客</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
-      <title>与中国关联的黑客利用尼泊尔-西藏洪水诱饵发起针对200余目标的Sliver钓鱼攻击</title>
+      <title>富士康被勒索 1 亿：55GB 员工数据挂上暗网</title>
+      <link>https://www.anquanke.com/post/id/316651</link>
+      <guid isPermaLink="true">https://www.anquanke.com/post/id/316651</guid>
+      <description></description>
+      <category>安全客</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>八巨头罕见联手：AI正在拆掉HTTPS的地基</title>
+      <link>https://www.anquanke.com/post/id/316648</link>
+      <guid isPermaLink="true">https://www.anquanke.com/post/id/316648</guid>
+      <description></description>
+      <category>安全客</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>知名连锁超市遭网络攻击，数天损失近8亿元</title>
+      <link>https://www.secrss.com/articles/96568</link>
+      <guid isPermaLink="true">https://www.secrss.com/articles/96568</guid>
+      <description>澳大利亚最大连锁超市Woolworths一周前遭受网络攻击，发生数据泄露并暂停在线购物服务，至今仍未恢复，不仅自...</description>
+      <category>安全内参</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>工行一省级分行收数据安全“双罚”罚单，个金业务部人员被罚</title>
+      <link>https://www.secrss.com/articles/96566</link>
+      <guid isPermaLink="true">https://www.secrss.com/articles/96566</guid>
+      <description>工商银行山东省分行被警告、通报批评，被没收违法所得937.58元，并被罚款488.05万元。</description>
+      <category>安全内参</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>大模型可以定向删除危险知识了：通用能力保留91%以上，微调后依然有效</title>
+      <link>https://www.secrss.com/articles/96567</link>
+      <guid isPermaLink="true">https://www.secrss.com/articles/96567</guid>
+      <description>有害知识转移到专家中定向切除，几乎不伤模型能力。</description>
+      <category>安全内参</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>AI智能体时代关于安全资产管理的思考</title>
+      <link>https://www.secrss.com/articles/96558</link>
+      <guid isPermaLink="true">https://www.secrss.com/articles/96558</guid>
+      <description>本文从发现、识别、治理、运营四个维度，聊聊AI时代如何管好安全资产。</description>
+      <category>安全内参</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>MCP安全风险分析及技术建议</title>
+      <link>https://www.secrss.com/articles/96556</link>
+      <guid isPermaLink="true">https://www.secrss.com/articles/96556</guid>
+      <description>本文从MCP的角色结构与运行流程出发，按执行面、数据面、来源面、数据流面、链路面、配置面六个方面逐层拆解...</description>
+      <category>安全内参</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>AI成了黑产帮凶？远控木马调用Gemini完成手机提权</title>
+      <link>https://www.secrss.com/articles/96549</link>
+      <guid isPermaLink="true">https://www.secrss.com/articles/96549</guid>
+      <description>AI 在这里承担的是“在没见过的手机上走完开发者选项开通流程”这一关键提权步骤。</description>
+      <category>安全内参</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>200多名密码学者发联名信，要求OpenAI与Anthropic放开密码研究</title>
+      <link>https://www.secrss.com/articles/96554</link>
+      <guid isPermaLink="true">https://www.secrss.com/articles/96554</guid>
+      <description>禁AI破解密码，反倒帮了黑客？AES之父在内227名顶尖专家联名要求松绑！</description>
+      <category>安全内参</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>2元1条！河北保定大量产妇及配偶的个人信息遭泄露买卖</title>
+      <link>https://www.secrss.com/articles/96559</link>
+      <guid isPermaLink="true">https://www.secrss.com/articles/96559</guid>
+      <description>2元1条！大量产妇信息遭泄露买卖，包括生产日期、孩子性别……观点：孩子刚出生，全家信息就被倒卖，任何从中赚...</description>
+      <category>安全内参</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>美国防部新版网络安全战略机密版获准：三大优先事项与AI布局成重点</title>
+      <link>https://www.secrss.com/articles/96546</link>
+      <guid isPermaLink="true">https://www.secrss.com/articles/96546</guid>
+      <description>美国国防部已批准新版网络安全战略机密版本。</description>
+      <category>安全内参</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>研究人员确认 Kryptos Logic 为 Predator 间谍软件零日漏洞供应商</title>
+      <link>https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html</guid>
+      <description>国际特赦组织安全实验室和调查新闻机构 Lighthouse Reports 今日报道，美国安全公司 Kryptos Logic 向 Intellexa 的 Predator 间谍软件提供了零日漏洞利用代码，用于入侵至少从 2021 年至 2024 年期间的手机。该公司证实与其合作...</description>
+      <category>The Hacker News</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>官方 Zotero MCP Server 发布遭劫持，向 Windows 和 macOS 投放恶意软件</title>
+      <link>https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html</guid>
+      <description>威胁行为者篡改了“zotero-mcp-server”，这是一个用于将人工智能 (AI) 助手连接到 Zotero 的 Python 包，以此向 Windows 和 macOS 系统投递恶意软件加载器。“Zotero-mcp-server”是一个允许 AI 助手直接与 Zoter...</description>
+      <category>The Hacker News</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>您的 CI/CD 流水线拥有生产环境访问权限，谁在控制它？</title>
+      <link>https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html</guid>
+      <description>CI/CD 流水线安全要求控制谁能修改工作流、作业可以访问哪些生产系统以及部署凭据的使用方式。拥有生产环境访问权限的 CI/CD 工作流应像其他特权身份一样进行管理。典型的部署作业可能会检索云凭据...</description>
+      <category>The Hacker News</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Windows 版 Mailbird 电子邮件客户端官方安装程序及应用内更新中发现恶意软件</title>
+      <link>https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html</guid>
+      <description>该公司周末表示，Mailbird Next（Mailbird 电子邮件客户端的重建版本）的部分官方 Windows 安装程序和内部应用更新被篡改以包含恶意软件。该恶意软件为潜在攻击者提供了一种进入受影响计算机的途径，且该公司无法确认是否...</description>
+      <category>The Hacker News</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Etherscan 称攻击者利用 ASP.NET 和 IIS 缺陷入侵部分服务器</title>
+      <link>https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html</guid>
+      <description>以太坊区块链浏览器和搜索引擎 Etherscan 周一披露，其部分服务器因利用微软 ASP.NET 和 Internet Information Services (IIS) 中最近披露的两个安全缺陷而被攻破，这些缺陷分别被称为 NemesIIS 和 IIS2Bleed。“鉴于...”</description>
+      <category>The Hacker News</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>印度下令 WhatsApp、Telegram 和 Signal 自 2027 年 1 月起账户需绑定 SIM 卡</title>
+      <link>https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html</guid>
+      <description>印度政府已下令 WhatsApp、Telegram 和 Signal 等主要即时通讯应用程序，自 2027 年 1 月 1 日起，仅允许通过 SIM 卡绑定创建新账户。“自 2027 年 1 月 1 日起，应用程序提供商必须仅通过 SIM 卡绑定创建新用户账户，并...</description>
+      <category>The Hacker News</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>攻击者利用 Vite 关键漏洞植入针对 Claude Code 和 Codex 的后门</title>
+      <link>https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</guid>
+      <description>威胁行为者正在利用近期修补的影响 Vite 的安全缺陷，投递一种旨在窃取与 Anthropic Claude Code、OpenAI Codex、Google Antigravity 和 Gemini CLI 等人工智能 (AI) 编码工具相关的凭据和令牌的植入物。该活动已被...</description>
+      <category>The Hacker News</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Mitel 在补丁发布前修订 MiCollab 加固脚本以应对活跃利用的漏洞</title>
+      <link>https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html</guid>
+      <description>Mitel 发布了加固脚本的更新版本，以帮助客户在披露 MiCollab 和 MiVoice Business Solution Virtual Instance (MiVB SVI) 中的安全漏洞后降低风险暴露，该公司表示这些漏洞正遭到活跃利用。“拥有 MiCo...</description>
+      <category>The Hacker News</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>与中国有关联的黑客利用尼泊尔-西藏洪水诱饵发起 Sliver 钓鱼活动，目标超 200 人</title>
       <link>https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html</link>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html</guid>
-      <description>一名与中国有关联的威胁行为者正利用与2026年8月尼泊尔-西藏洪水相关的诱饵，针对藏人组织发起网络钓鱼活动，旨在部署Sliver植入程序。这些定向 spear-phishing（鱼叉式钓鱼）活动被归因于一个由Volexity追踪为St...</description>
+      <description>观察到一名与中国有关联的威胁行为者利用与 2026 年 8 月尼泊尔-西藏洪水相关的诱饵，针对藏人组织发起活动，旨在投递 Sliver 植入物。这些有针对性的网络钓鱼活动被归因于 Volexity 追踪的网络间谍组织 St...</description>
       <category>The Hacker News</category>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
-      <title>Ledger敦促受影响用户转移资金，签名漏洞可能导致8款加密应用中的私钥泄露</title>
-      <link>https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html</guid>
-      <description>硬件钱包制造商Ledger昨日表示，其设备存在一处缺陷，一旦密钥签署了足够多的交易，攻击者即可推导出该私钥。此漏洞影响使用版本低于2.6.0的Ledger Bitcoin应用发送比特币的Taproot账户，以及运行在...</description>
-      <category>The Hacker News</category>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>HashiCorp确认HCP Terraform遭入侵影响部分客户，服务仍处于离线状态</title>
-      <link>https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</guid>
-      <description>这家隶属于IBM的公司昨日表示，对HashiCorp的HCP Terraform服务的入侵影响了部分客户。该公司称这些客户为“一小部分”，并表示已直接通知了他们。HCP Terraform是该公司托管的Terraform服务。自周三该公司报告...</description>
-      <category>The Hacker News</category>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>NemesIIS黑客利用ARTEX AI搜寻ASP.NET密钥以维持打补丁后的访问权限</title>
-      <link>https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</guid>
-      <description>微软周五表示，利用ARTEX AI框架的攻击者在通过经典ASP.NET中的NemesIIS漏洞入侵的服务器上搜索机器密钥、数据库凭据和其他机密信息。在一台服务器上，第一条命令是在服务器编译攻击者...</description>
-      <category>The Hacker News</category>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>微软详述ShadowWraith Windows后门：可在内存中编译并运行C#代码</title>
-      <link>https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html</guid>
-      <description>微软昨日表示，涉嫌属于俄罗斯Turla间谍组织的攻击者正在使用一种名为ShadowWraith的Windows后门，该后门会在受感染机器的内存中编译并运行操作者发送的C#源代码。由于代码来自操作者，后门的...</description>
-      <category>The Hacker News</category>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>AI辅助狩猎推动GitHub漏洞赏金奖金接近100万美元</title>
-      <link>https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/</guid>
-      <description>自年初以来，该代码托管平台已支付超过967,000美元的漏洞赏金奖励。本文《AI辅助狩猎推动GitHub漏洞赏金奖金接近100万美元》首发于Secu...</description>
+      <title>CVE 发布前关键 Vite 漏洞遭利用</title>
+      <link>https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/</guid>
+      <description>该漏洞被跟踪为 CVE-2026-140097，允许未经身份验证的攻击者实现远程代码执行。本文最初发布于 SecurityWeek...</description>
       <category>SecurityWeek</category>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>社会保障管理局在网络攻击期间切断与各州的部分计算机连接</title>
+      <link>https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/</guid>
+      <description>这一决定可能使一些失业人员——尤其是那些提出新申请的人——更难获得福利。本文最初发布于 SecurityWeek...</description>
+      <category>SecurityWeek</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>MedCom Solutions 数据泄露影响 50 万人</title>
+      <link>https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/</guid>
+      <description>黑客窃取了由第三方服务提供商托管和管理的 MedCom 服务器上的患者信息。本文最初发布于 SecurityWeek.</description>
+      <category>SecurityWeek</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>德勤通知美国员工薪酬数据泄露事件</title>
+      <link>https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/</guid>
+      <description>今年 9 月，一名威胁行为者访问了德勤的薪酬记录，其中包含员工的个人和财务信息。本文最初发布于 SecurityWeek...</description>
+      <category>SecurityWeek</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>美国政府服务器在 AI 驱动攻击中通过 NemesIIS 缺陷被黑</title>
+      <link>https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/</guid>
+      <description>随着勒索软件集团开始利用 NemesIIS，一名可能使用中文的行为者利用 Artex 植入 Webshell。本文最初发布于 SecurityWeek...</description>
+      <category>SecurityWeek</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>特朗普下令开展联邦网络安全审查，因 AI 驱动攻击袭击各州</title>
+      <link>https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/</guid>
+      <description>特朗普的备忘录指示其行政部门使用先进的人工智能工具来加强自身的网络安全。本文最初发布于 SecurityWeek...</description>
+      <category>SecurityWeek</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>五家欧洲航空公司披露客户数据泄露事件</title>
+      <link>https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/</guid>
+      <description>仅支付提供商 APEXX Global 的一次泄露就影响了三家欧洲航空公司的超过 57.5 万名客户。本文最初发布于 SecurityWeek...</description>
+      <category>SecurityWeek</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>尤金·卡巴斯基</title>
+      <link>https://x.com/e_kaspersky/status/2132453908983226439</link>
+      <guid isPermaLink="true">https://x.com/e_kaspersky/status/2132453908983226439</guid>
+      <description>Eugene Kaspersky</description>
+      <category>X (@e_kaspersky)</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>尤金·卡巴斯基</title>
+      <link>https://x.com/e_kaspersky/status/2132430873991721180</link>
+      <guid isPermaLink="true">https://x.com/e_kaspersky/status/2132430873991721180</guid>
+      <description>Eugene Kaspersky</description>
+      <category>X (@e_kaspersky)</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
