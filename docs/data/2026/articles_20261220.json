@@ -1,0 +1,65 @@
+{
+  "web": [
+    {
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "source": "The Hacker News",
+      "description": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero  researcher Jann Horn published yesterday.   The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.   A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the flaw's timing window, and his report does not claim the technique is practical for real attacks.   The flaw, tracked as CVE-2026-98432 , is a race in the code that sets up new IPv4 TCP connections. The kernel hands a connection request's IP options to the new socket without copying them, and a badly timed retransmission can leave one processor core reading those options after another has freed them, a bug type called a use-after-free.   The bug has been present since kernel version 4.4, which means unpatched systems going back years carry it wherever they accept inbound IPv4 T...",
+      "date": "2026-12-19",
+      "category": "web",
+      "title_en": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "description_en": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero  researcher Jann Horn published yesterday.   The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.   A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the flaw's timing window, and his report does not claim the technique is practical for real attacks.   The flaw, tracked as CVE-2026-98432 , is a race in the code that sets up new IPv4 TCP connections. The kernel hands a connection request's IP options to the new socket without copying them, and a badly timed retransmission can leave one processor core reading those options after another has freed them, a bug type called a use-after-free.   The bug has been present since kernel version 4.4, which means unpatched systems going back years carry it wherever they accept inbound IPv4 T...",
+      "title_zh": "Google发现无需Multipath TCP即可触发Linux内核关键漏洞的新方法",
+      "description_zh": "Google Project Zero研究员Jann Horn昨日发布的一项实验室测试显示，Linux内核TCP代码中的一个关键漏洞可通过单个普通TCP连接触发。结果表明，即使关闭Multipath TCP，服务器仍无法完全避免该漏洞的影响。"
+    },
+    {
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "source": "The Hacker News",
+      "description": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.   \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said .   The company has described Interests as a summary of a user's conversations with Muse, noting that it's rolling out the feature to work with partners and solicit user feedback. It also stressed that the content will not be used to serve personalized ads before March 31, 2027.   The fundamental idea is that information gleaned from a user's chat with Muse will be used to deliver tailored content or ads they see on Facebook or Instagram. As an example, Meta said a user might see more Reels featuring scenic trails and ads about hiking gear if they have been chatting with Muse about hiking.   In addition, Me...",
+      "date": "2026-12-19",
+      "category": "web",
+      "title_en": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "description_en": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.   \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said .   The company has described Interests as a summary of a user's conversations with Muse, noting that it's rolling out the feature to work with partners and solicit user feedback. It also stressed that the content will not be used to serve personalized ads before March 31, 2027.   The fundamental idea is that information gleaned from a user's chat with Muse will be used to deliver tailored content or ads they see on Facebook or Instagram. As an example, Meta said a user might see more Reels featuring scenic trails and ads about hiking gear if they have been chatting with Muse about hiking.   In addition, Me...",
+      "title_zh": "苹果App Store上五款假冒Meta Muse应用绕过双重验证劫持Facebook账号",
+      "description_zh": "Meta正在为其Muse人工智能（AI）助手引入一项名为“兴趣”的可选新功能，允许其将用户的兴趣和购物偏好与Facebook及Instagram共享。“这将有助于个性化您的体验并展示更优质的内容，包括更具针对性的广告。”"
+    },
+    {
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "source": "The Hacker News",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added  two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities ( KEV ) catalog, following reports of active exploitation.   The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux before build 1.9.3.1039. They have been patched in version 1.9.3 HF5 released earlier this week.   CVE-2026-152070 (CVSS score: 8.8) has been described as an improper authorization vulnerability in the system log collection component that could lead to local privilege escalation. CVE-2026-152079 (CVSS score: 8.8) is an operating system command injection bug that also allows for local privilege escalation.   As previously reported  by The Hacker News, their addition to the KEV catalog comes after the Canadian Centre for Cyber Security noted in an advisory that \"CVE-2026-152070 and CVE-2026-1...",
+      "date": "2026-12-19",
+      "category": "web",
+      "title_en": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "description_en": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added  two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities ( KEV ) catalog, following reports of active exploitation.   The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux before build 1.9.3.1039. They have been patched in version 1.9.3 HF5 released earlier this week.   CVE-2026-152070 (CVSS score: 8.8) has been described as an improper authorization vulnerability in the system log collection component that could lead to local privilege escalation. CVE-2026-152079 (CVSS score: 8.8) is an operating system command injection bug that also allows for local privilege escalation.   As previously reported  by The Hacker News, their addition to the KEV catalog comes after the Canadian Centre for Cyber Security noted in an advisory that \"CVE-2026-152070 and CVE-2026-1...",
+      "title_zh": "黑客利用Acronis备份插件两个漏洞威胁Linux托管服务器",
+      "description_zh": "美国网络安全和基础设施安全局（CISA）于周五将影响cPanel和WebHost Manager（WHM）中Acronis备份插件的两个高危安全漏洞加入其已知被利用漏洞（KEV）目录，此前已有报告指出这些漏洞正遭活跃利用。"
+    },
+    {
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "description": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.The postFresh Acronis cPanel Backup Plugin Flaws Exploited in Attacksappeared fir...",
+      "date": "2026-12-19",
+      "category": "web",
+      "title_en": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "description_en": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.The postFresh Acronis cPanel Backup Plugin Flaws Exploited in Attacksappeared fir...",
+      "title_zh": "Acronis cPanel备份插件新漏洞在攻击中被利用",
+      "description_zh": "Acronis警告称，两个高危本地权限提升漏洞已在有限的定向攻击中被利用。"
+    },
+    {
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "source": "SecurityWeek",
+      "description": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.The postRussian Jailed in US for Role in ICS Hacking Spreeappeared fir...",
+      "date": "2026-12-19",
+      "category": "web",
+      "title_en": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "description_en": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.The postRussian Jailed in US for Role in ICS Hacking Spreeappeared fir...",
+      "title_zh": "俄罗斯人因参与工控系统黑客攻击在美国获刑",
+      "description_zh": "Artem Revenskii与受俄罗斯政府赞助的组织Sector16合作，针对工业控制系统（ICS）和SCADA系统开展黑客攻击行动。"
+    }
+  ],
+  "x": []
+}
